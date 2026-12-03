@@ -1,0 +1,30 @@
+(.venv312) PS C:\Users\Admin\PycharmProjects\PythonProject\pjn-agents> python main.py --task 6
+=== Zadanie 6 ===
+
+Task: Please load and summarize the PDF file: example.pdf
+C:\Users\Admin\PycharmProjects\PythonProject\.venv312\Lib\site-packages\langchain_google_genai\chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+
+Stage 1 - PDF Reading
+------------------------------------------------------------
+File: example.pdf
+Number of Pages: 1
+Number of read words: 1301
+[OK] File read.
+
+Stage 2 - Summary
+------------------------------------------------------------
+[OK] Summary Generated.
+
+Stage 3 - Answer
+------------------------------------------------------------
+Oto podsumowanie zawartości pliku PDF w języku polskim:
+
+Oto podsumowanie książki „Kto zabrał mój ser?” w kilku kluczowych punktach:
+
+* **Czym jest ta książka:** To prosta, pouczająca przypowieść o radzeniu sobie ze zmianami w życiu prywatnym i zawodowym.
+* **Metafory:**
+  * **„Ser”** symbolizuje to, czego pragnziemy w życiu (np. dobra praca, pieniądze, relacje, zdrowie czy spokój ducha).
+  * **„Labirynt”** to miejsce, w którym szukamy tego, czego chcemy (np. miejsce pracy, rodzina, środowisko).
+* **Bohaterowie:** Cztery postaci – dwie myszy (Sniff i Scurry) oraz dwa „ludziki” wielkości myszy (Hem i Haw), które pewnego dnia stają w obliczu niespodziewanej zmiany (zniknięcia sera).
+* **Główny przekaz:** Książka pokazuje, jak skutecznie adaptować się do zmian, aby osiągnąć większy sukces i odczuwać mniejszy stres w życiu i pracy.

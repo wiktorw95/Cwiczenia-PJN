@@ -1,0 +1,12 @@
+(.venv312) PS C:\Users\Admin\PycharmProjects\PythonProject\pjn-agents> python main.py --task 2
+=== Zadanie 2 ===
+
+Question: Call my mom
+C:\Users\Admin\PycharmProjects\PythonProject\.venv312\Lib\site-packages\langchain_google_genai\chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+
+Selected Tool: call-tool
+Tool Result: Call simulated successfully.
+
+Agent Answer:
+I have placed a call to your mom.

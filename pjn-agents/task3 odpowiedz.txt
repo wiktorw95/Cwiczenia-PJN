@@ -1,0 +1,28 @@
+(.venv312) PS C:\Users\Admin\PycharmProjects\PythonProject\pjn-agents> python main.py --task 3
+=== Zadanie 3 ===
+
+TEST 1
+------------------------------------------------------------
+Question: Call my mom
+C:\Users\Admin\PycharmProjects\PythonProject\.venv312\Lib\site-packages\langchain_google_genai\chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+Tool: call-tool
+Reason: {'contact': 'Mom'}
+Result: Simulated call to: Mom
+Answer: I'm calling your mom now.
+
+TEST 2
+------------------------------------------------------------
+Question: Add task to buy grandma flowers
+Tool: task-tool
+Reason: {'task': 'buy grandma flowers'}
+Result: Task creation simulated: buy grandma flowers
+Answer: I've added "buy grandma flowers" to your task list.
+
+TEST 3
+------------------------------------------------------------
+Question: Play Despacito
+Tool: play-music
+Reason: {'song': 'Despacito'}
+Result: Cannot play Despacito. Music player is out of reach.
+Answer: I'm sorry, I can't play "Despacito" right now because my music player is out of reach.

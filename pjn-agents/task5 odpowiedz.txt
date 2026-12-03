@@ -1,0 +1,112 @@
+(.venv312) PS C:\Users\Admin\PycharmProjects\PythonProject\pjn-agents> python main.py --task 5
+=== Zadanie 5 ===
+C:\Users\Admin\PycharmProjects\PythonProject\.venv312\Lib\site-packages\langchain_google_genai\chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+
+============================================================
+Pytanie: Remind me to buy milk
+
+Answer:
+I can't set actual reminders, as I don't have access to your device's reminder app or clock, but consider this your friendly nudge: **Don't forget to buy milk!** 🥛
+
+============================================================
+Pytanie: Tell me about Python programming
+
+Answer:
+**Python** is one of the most popular, powerful, and versatile programming languages in the world today. Created by **Guido van Rossum** and first released in 1991, Python's design philosophy emphasizes code readability with its notable use of significant whitespace.
+
+Here is an overview of what makes Python so popular and how it is used:
+
+---
+
+### 1. Key Characteristics of Python
+* **Easy to Learn and Read:** Python’s syntax resembles plain English, making it an ideal language for beginners. It allows developers to write programs with fewer lines of code compared to languages like C++ or Java.
+* **Interpreted:** Python code is executed line by line as the program runs, which makes debugging much easier.
+* **Dynamically Typed:** You don't need to explicitly declare the data type of a variable (e.g., `x = 5` instead of `int x = 5`). The type is determined automatically at runtime.
+* **Object-Oriented and Procedural:** Python supports multiple programming paradigms, allowing developers to write simple procedural scripts or complex object-oriented systems.
+* **Extensive Standard Library:** Python comes with a "batteries-included" philosophy, meaning it has built-in modules and packages for handling tasks like reading JSON, regular expressions, math, and web browsing.
+
+---
+
+### 2. Common Use Cases
+Python’s versatility means it is used across a wide variety of industries and domains:
+
+* **Data Science & Machine Learning:** Python is the undisputed king of AI and data science. Libraries like **Pandas, NumPy, Scikit-Learn, TensorFlow, and PyTorch** make it the go-to tool for data analysis, deep learning, and neural networks.
+* **Web Development:** Backend web frameworks like **Django** and **Flask** allow developers to build robust, scalable websites and web applications quickly.
+* **Automation & Scripting:** Because Python is so quick to write, it is heavily used to automate repetitive tasks, such as file renaming, web scraping (using tools like BeautifulSoup or Selenium), or sending automated emails.
+* **Software Testing:** Python is widely used for software testing (both unit testing and integration testing) using frameworks like **PyTest** and **Unittest**.
+* **DevOps and Cloud:** Many cloud platforms (like AWS, Google Cloud, and Azure) and DevOps tools use Python for infrastructure automation and scripting.
+
+---
+
+### 3. A Quick Code Example
+To give you a feel for what Python looks like, here is a simple program that prints "Hello, World!" and defines a function to check if a number is even:
+
+```python
+# A simple function to check if a number is even
+def is_even(number):
+    if number % 2 == 0:
+        return True
+    else:
+        return False
+
+# Testing the function
+my_number = 4
+if is_even(my_number):
+    print(f"{my_number} is even!")
+else:
+    print(f"{my_number} is odd!")
+```
+
+---
+
+### 4. Why Do People Love It? (Pros and Cons)
+**Pros:**
+* Huge, active community (easy to find tutorials and troubleshooting help).
+* Thousands of third-party packages available via the **Python Package Index (PyPI)**.
+* High productivity—you can build prototypes and applications much faster than in other languages.
+
+**Cons:**
+* **Speed:** Because it is an interpreted, dynamically typed language, Python can be slower than compiled languages like C or C++ (though for most applications, this difference is negligible).
+* **Mobile Development:** Python is not widely used for native mobile app development (iOS/Android), where Swift, Kotlin, or Flutter are preferred.
+
+### Summary
+Whether you want to build the next breakthrough artificial intelligence model, automate your daily chores at work, or build a website from scratch, Python is an exceptional language to learn.
+
+============================================================
+Pytanie: Tell me about the Eiffel Tower
+Tool used: wiki-search
+Result: The Eiffel Tower (  EYE-fəl; French: Tour Eiffel [tuʁ ɛfɛl] ) is a lattice tower on the Champ de Mars in Paris, France. It is named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889.
+
+Locally nicknamed "La dame de fer" (French for "Iron Lady") for its use of wrought iron, it was constructed as the centrepiece of the 1889 World's Fair, and to crown the centennial anniversary of the French Revolution.
+
+Answer:
+The **Eiffel Tower** (French: *Tour Eiffel*) is one of the most recognizable structures in the world and a global cultural icon of France. Located on the Champ de Mars in Paris, it is named after the engineer Gustave Eiffel, whose company designed and built it.
+
+Here are some key facts about the Eiffel Tower:
+
+### 1. History and Construction
+* **The 1889 World's Fair:** The tower was built as the entrance arch and centerpiece for the *Exposition Universelle* (World's Fair) of 1889, which celebrated the 100th anniversary of the French Revolution.
+* **Construction Timeline:** Construction began on January 28, 1887, and was completed on March 31, 1889.
+* **The "Iron Lady":** Locally nicknamed *La dame de fer* (The Iron Lady), it is constructed of puddled iron (wrought iron) and weighs approximately 10,100 tonnes.
+* **Early Controversy:** When it was first built, many of Paris's leading artists and intellectuals strongly protested the design, calling it an eyesore. Today, it is celebrated as a masterpiece of structural engineering.
+
+### 2. Height and Design
+* **Height:** When completed, it was the tallest man-made structure in the world—a title it held for 41 years until the Chrysler Building was built in New York in 1930.
+* **Current Height:** Including the antenna at the top, the tower stands at **330 meters (1,083 feet)** tall, roughly equivalent to an 81-story building.
+* **Thermal Expansion:** Because it is made of metal, the tower's height changes with the seasons. During the summer heat, the metal expands, making the tower grow by up to 15 centimeters (6 inches) and tilt slightly away from the sun. In the winter cold, the metal contracts.
+
+### 3. Levels and Visitor Experience
+The tower has three levels for visitors:
+* **First Floor:** Features glass floor sections looking straight down, exhibition spaces, shops, and restaurants.
+* **Second Floor:** Features observation areas, shops, and the Michelin-starred restaurant *Le Jules Verne*.
+* **The Summit (Top Floor):** The highest accessible observation deck in the European Union. It includes a recreation of Gustave Eiffel’s original office and a champagne bar. Visitors can reach the top by stairs (over 1,600 steps to the top) or by elevators.
+
+### 4. Lighting and Illuminations
+* **Light Show:** Every evening from dusk until 1:00 AM, the tower sparkles with thousands of golden lights for five minutes at the top of every hour.
+* **Beacon:** A powerful light beacon at the very top projects a beam visible up to 80 kilometers (50 miles) away.
+
+### 5. Cultural Significance
+The Eiffel Tower is the most-visited paid monument in the world, welcoming millions of tourists every year. It has also appeared in countless films, books, and artworks, serving as the ultimate romantic backdrop and symbol of Paris and France as a whole.
+
+============================================================

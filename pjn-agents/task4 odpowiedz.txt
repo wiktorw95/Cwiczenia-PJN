@@ -1,0 +1,14 @@
+(.venv312) PS C:\Users\Admin\PycharmProjects\PythonProject\pjn-agents> python main.py --task 4
+=== Zadanie 4 ===
+C:\Users\Admin\PycharmProjects\PythonProject\.venv312\Lib\site-packages\langchain_google_genai\chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+User: My name is John
+AI: Nice to meet you, John! How can I help you today?
+
+User: I live in Berlin
+AI: Berlin is a fantastic city! From the historical sights like the Brandenburg Gate to the great food and culture, there's always a lot going on.
+
+How are things in Berlin today, John?
+
+User: Where do I live and what is my name?
+AI: You live in Berlin, and your name is John!

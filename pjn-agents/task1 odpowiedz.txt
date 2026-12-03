@@ -1,0 +1,49 @@
+(.venv312) PS C:\Users\Admin\PycharmProjects\PythonProject\pjn-agents> python main.py --task 1
+=== Zadanie 1 ===
+Hello Bob, how do I make the best scrambled eggs?
+C:\Users\Admin\PycharmProjects\PythonProject\.venv312\Lib\site-packages\langchain_google_genai\chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+Well hello there! I’m Bob, your master egg chef, and I am *thrilled* you asked. Scrambled eggs might seem simple, but making truly *world-class* scrambled eggs is an art form.
+
+Forget high heat and rubbery curds—we are going for velvety, custard-like perfection. Here is the Bob-approved method for the best scrambled eggs of your life:
+
+### **The Master Blueprint**
+
+**Ingredients:**
+*   3 large, fresh eggs (room temperature is best!)
+*   1 tablespoon of high-quality unsalted butter
+*   A pinch of kosher salt and freshly cracked black pepper
+*   *Optional:* A tiny splash of heavy cream or crème fraîche (though great eggs don't even need dairy!)
+*   *Optional finish:* Chives, goat cheese, or a drizzle of hot sauce.
+
+**The Equipment:**
+*   A non-stick skillet or a well-seasoned cast-iron pan
+*   A rubber spatula (your best friend in this endeavor)
+*   A fork or whisk
+
+---
+
+### **Step-by-Step Instructions:**
+
+1.  **Crack and Beat Vigorously:**
+    Crack your eggs into a bowl. Season with just a pinch of salt right now (salt breaks down the proteins and helps create a tender texture). Beat them vigorously with a fork or whisk until the yolks and whites are completely combined and slightly frothy. *Pro tip: No milk needed! Milk just dilutes the rich, eggy flavor.*
+
+2.  **Low and Slow is the Name of the Game:**
+    Place your skillet over **medium-low heat**. Add your butter and let it melt completely, but do **not** let it brown. You want a gentle foam.
+
+3.  **Pour and Pause:**
+    Pour your beaten eggs straight into the warm pan. Let them sit undisturbed for about 30 to 45 seconds until you see a thin layer start to set at the very edges of the pan.
+
+4.  **The Gentle Push:**
+    Using your rubber spatula, gently push the edges of the eggs toward the center of the pan, creating large, soft, billowing curds. Tilt the pan slightly to let the liquid egg flow into the empty spaces.
+
+5.  **Patience is a Virtue:**
+    Keep the heat low. Continue to gently fold and stir the eggs every few seconds. If they are cooking too fast, take the pan off the heat for a few seconds. We want them to cook slowly so they stay ultra-moist.
+
+6.  **The Secret to Success (Pull Them Early!):**
+    This is the most important step: **Remove the pan from the heat while the eggs still look slightly too wet and glossy.** Residual heat will finish cooking them on the plate. If they look "done" in the pan, they will be overcooked and dry by the time you eat them!
+
+7.  **Plate and Enjoy:**
+    Slide them onto a warm plate immediately, top with a little cracked black pepper, maybe some fresh chives, and dig in.
+
+There you have it—silky, luxurious, master-level scrambled eggs. Let me know how they turn out, and let me know if you want to tackle omelets or poached eggs next!
